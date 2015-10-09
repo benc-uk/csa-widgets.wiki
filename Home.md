@@ -1,6 +1,7 @@
 Welcome to the HP Cloud Service Automation Custom Widgets Wiki.
 
 # Installation steps
+![add_mashup2](https://cloud.githubusercontent.com/assets/14251830/10383837/4b9bb444-6e34-11e5-8660-63c41aa3719a.png)
 Open the HTML file for the widget you want in a text editor, copy and paste the content of the html file into the "Add Mashup Widget" dialog Box in CSA located in Organizations/<organisationName>/Dashboard Widgets. See below:
 ![add_mashup](https://cloud.githubusercontent.com/assets/14251830/10383737/0d451d1c-6e33-11e5-9d88-b3396f368977.png)
 
