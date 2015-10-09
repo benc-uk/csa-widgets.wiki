@@ -12,3 +12,12 @@
 
 #### Weather Widget
 ![2015-07-02_141552](https://cloud.githubusercontent.com/assets/14982936/10401580/c82a1d74-6eb7-11e5-845d-f8a277f82b12.png)
+
+#### Subscriptions by Day Widget
+![widget](https://cloud.githubusercontent.com/assets/14251830/10383735/03cb5792-6e33-11e5-9784-a113ec2e749b.png)
+
+#### Current Services Widget
+![services](https://cloud.githubusercontent.com/assets/14251830/10383688/a3e4b2ec-6e32-11e5-9025-f5dace54111f.png)
+
+#### vCenter Widget
+![stuff](https://cloud.githubusercontent.com/assets/14251830/10383736/085c7804-6e33-11e5-97c1-ca24c9c88cdf.png)
