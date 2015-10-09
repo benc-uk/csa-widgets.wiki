@@ -10,7 +10,7 @@ Open the HTML file for the widget you want in a text editor, copy and paste the 
 **Note.** You will have to log out and back into the relevant organisation consumer portal for changes to take effect
 
 #### Extra configuration required for the 'Quota' widget:
-- Create a folder named quotas in the following location: *{csa_base_dir}\portal\node_modules\mpp-ui\dist\quotas\* Place the quota text files in this folder. This repo contains some examples inside the [quotas folder](https://github.com/benc-uk/csa-widgets/tree/master/quotas)
+- Create a folder named **'quotas'** in the following location: *{csa_base_dir}\portal\node_modules\mpp-ui\dist\quotas\* Place the quota text files in this folder. This repo contains some examples inside the [quotas folder](https://github.com/benc-uk/csa-widgets/tree/master/quotas)
  - **quotas\defaults.txt** – CSA system wide quota. Must have at least this file in place
  - **quotas\\{org_name}.txt** – Override quotas for specified CSA organisation. Ignored if file not found
  - **quotas\\{username}.txt** – Override quotas for specified user. Ignored if file not found
