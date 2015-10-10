@@ -19,5 +19,5 @@
 #### Current Services Widget
 ![services](https://cloud.githubusercontent.com/assets/14251830/10383688/a3e4b2ec-6e32-11e5-9025-f5dace54111f.png)
 
-#### vCenter Widget
+#### Generic Widget
 ![stuff](https://cloud.githubusercontent.com/assets/14251830/10383736/085c7804-6e33-11e5-97c1-ca24c9c88cdf.png)
