@@ -24,8 +24,8 @@ Open the HTML file for the widget you want in a text editor, copy and paste the 
 #### Extra configuration required for the 'Current Services' Widget:
 - Place the two JavaScript files **jquery.flot.js** and **jquery.flot.pie.js** found in the [scripts folder](https://github.com/benc-uk/csa-widgets/tree/master/scripts) into *{csa_base_dir}\portal\node_modules\mpp-ui\dist\scripts*
 
-#### Extra configuration required for the 'vCenter' Widget:
-- Create a folder named **vcenter_widget** in the location: *{csa_base_dir}\portal\node_modules\mpp-ui\dist\* and place the XML file **'vcenter_input.xml'** parsed by the widget in this folder. 
+#### Extra configuration required for the 'Generic' Widget:
+- Create a folder named **generic_widget** in the location: *{csa_base_dir}\portal\node_modules\mpp-ui\dist\* and place the XML file **'generic_input.xml'** parsed by the widget in this folder. 
 - This widget will also read 'vmwareLogo.jpg' from this same directory
-- This repo [contains an example folder](https://github.com/benc-uk/csa-widgets/tree/master/vcenter_widget) containing both files
-- It is assumed that some external process or workflow updates the **vcenter_input.xml** file periodically, this is not done by the widget
+- This repo [contains an example folder](https://github.com/benc-uk/csa-widgets/tree/master/generic_widget) containing both files
+- It is assumed that some external process or workflow updates the **generic_input.xml** file periodically, this is not done by the widget
